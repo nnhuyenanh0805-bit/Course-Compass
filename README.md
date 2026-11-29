@@ -5,4 +5,4 @@ nguồn tham khảo hiện tại thường chỉ là các bài viết rời rạ
 hoặc những lời truyền miệng thiếu tính xác thực, dễ dẫn đến việc chọn sai môn
 và ảnh hưởng đến quá trình học tập.
 
-Web có thể được truy cập qua link sau
+Web có thể được truy cập qua link sau https://nnhuyenanh0805-bit.github.io/Course-Compass/
