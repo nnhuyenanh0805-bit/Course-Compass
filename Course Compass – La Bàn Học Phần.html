@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Course Compass – La Bàn Học Phần</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--sf:#fff;--tx:#17213a;--mt:#5b6680;--br:#12284f;--bd:#dbe2ee;--hd:rgba(243,246,251,.94);--ok:#1b8a5a;--md:#b7791f;--hard:#c0392b;--or:#f2a900;--ink:#12284f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1426;--sf:#15203a;--tx:#eaeef8;--mt:#a3adc4;--br:#9fc0ff;--bd:#27345a;--hd:rgba(12,20,38,.94);--ok:#4cc790;--md:#f0b84c;--hard:#ff7b6b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1426;--sf:#15203a;--tx:#eaeef8;--mt:#a3adc4;--br:#9fc0ff;--bd:#27345a;--hd:rgba(12,20,38,.94);--ok:#4cc790;--md:#f0b84c;--hard:#ff7b6b;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 'Be Vietnam Pro',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:30}
+h1,h2,h3{font-family:Lexend,'Be Vietnam Pro',sans-serif;line-height:1.2;margin:0 0 .5em;color:var(--br)}
+h1{font-size:clamp(2rem,5vw,3.2rem)}h2{font-size:clamp(1.5rem,3vw,2rem)}h3{font-size:1.1rem}
+a{color:inherit}.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hd);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+.nv{display:flex;align-items:center;gap:20px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font:700 1.05rem Lexend;color:var(--br);text-decoration:none;margin-right:auto}
+.logo small{display:block;font:400 .68rem 'Be Vietnam Pro';color:var(--mt)}
+.nv nav{display:flex;gap:4px}.nv nav a{padding:8px 14px;border-radius:99px;text-decoration:none;font-weight:500;font-size:.95rem}
+.nv nav a:hover,.nv nav a.on{background:var(--br);color:var(--bg)}
+.mb{display:none;background:none;border:1px solid var(--bd);border-radius:8px;padding:6px 10px;color:var(--tx);font-size:1.1rem}
+@media(max-width:720px){.mb{display:block}.nv nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--sf);flex-direction:column;padding:10px 20px;border-bottom:1px solid var(--bd)}.nv nav.open{display:flex}}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 22px;font:600 .95rem 'Be Vietnam Pro';cursor:pointer;text-decoration:none;background:var(--or);color:var(--ink)}
+.btn.o{background:transparent;color:inherit;border:1.5px solid currentColor}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.hero{background:#12284f;color:#fff;padding:56px 0}.hero h1{color:#fff}
+.hg{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+@media(max-width:800px){.hg{grid-template-columns:1fr}}
+.hero p{color:#c9d5ee;max-width:46ch}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.dial{text-align:center}.dial svg{width:min(300px,80%)}
+#nd{transform-origin:100px 100px;transition:transform .9s cubic-bezier(.3,1.5,.5,1)}
+.chips{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.chips button{border:1.5px solid #5f7bb0;background:none;color:#fff;border-radius:99px;padding:6px 16px;font:500 .9rem 'Be Vietnam Pro';cursor:pointer}
+.chips button.on{background:var(--or);color:var(--ink);border-color:var(--or)}
+.dial small{display:block;color:#9fb2d8;margin-top:8px}
+section{padding:52px 0}.sub{color:var(--mt);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:20px}
+.ic{width:42px;height:42px;border-radius:10px;background:var(--br);color:var(--bg);display:grid;place-items:center;font-size:1.3rem;margin-bottom:12px}
+.srch{display:flex;gap:8px;margin-top:-26px;position:relative}
+.srch input{flex:1}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--bd);border-radius:10px;background:var(--sf);color:var(--tx);font:inherit}
+textarea{min-height:84px;resize:vertical}label{display:block;font-weight:500;font-size:.9rem;margin:14px 0 5px}
+.vid{aspect-ratio:16/9;background:#12284f;border-radius:14px;display:grid;place-items:center;color:#fff;text-align:center;padding:16px}
+.vid b{font-size:2.4rem;color:var(--or)}
+.bd{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.78rem;font-weight:600;border:1.5px solid}
+.bd.d{color:var(--ok)}.bd.t{color:var(--md)}.bd.k{color:var(--hard)}
+.meta{color:var(--mt);font-size:.88rem}.star{color:var(--or);letter-spacing:2px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+.stat b{display:block;font:700 2.4rem Lexend;color:var(--br)}
+.q{border-left:4px solid var(--or)}.q p{margin:0 0 10px}
+.cta{background:#12284f;color:#fff;border-radius:18px;padding:40px 28px;text-align:center}.cta h2{color:#fff}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.rv{border-top:1px solid var(--bd);padding:14px 0}.rv dl{margin:8px 0 0;display:grid;grid-template-columns:110px 1fr;gap:4px 10px;font-size:.92rem}.rv dt{color:var(--mt)}.rv dd{margin:0}
+footer{background:#0c1c3a;color:#c9d5ee;padding:44px 0 28px;margin-top:40px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer h3{color:#fff}footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:var(--or)}
+.sm{font-size:.82rem;margin-top:26px;border-top:1px solid #27406d;padding-top:14px}
+.ok{background:var(--sf);border:2px solid var(--ok);border-radius:14px;padding:22px;margin-top:20px}
+.back{background:none;border:0;color:var(--br);font:500 .95rem 'Be Vietnam Pro';cursor:pointer;padding:0;margin-bottom:14px}
+.g2{grid-template-columns:repeat(2,1fr)}@media(max-width:560px){.g2{grid-template-columns:1fr}}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(5,10,25,.7);display:flex;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px))}.ov[hidden]{display:none}
+.md{background:var(--bg);border-radius:16px;max-width:760px;width:100%;max-height:100%;overflow-y:auto;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w nv">
+<a class="logo" href="#home" aria-label="Course Compass – về trang chủ"><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="#f2a900" stroke-width="3"/><path d="M20 6l5 14-5 14-5-14z" fill="#12284f" stroke="#f2a900" stroke-width="1.5"/><circle cx="20" cy="20" r="2.5" fill="#f2a900"/></svg><span>Course Compass<small>Chọn đúng môn, đi đúng hướng</small></span></a>
+<button class="mb" id="mb" aria-label="Mở menu">☰</button>
+<nav id="nav"><a href="#home" data-v="home">Trang chủ</a><a href="#search" data-v="search">Tìm học phần</a><a href="#review" data-v="review">Viết đánh giá</a><a href="#" id="lh">Liên hệ</a></nav>
+</div></header>
+<main id="app"></main>
+<div class="ov" id="ov" hidden><div class="md" id="md" role="dialog" aria-modal="true" aria-label="Chi tiết học phần"></div></div>
+<footer id="ft"><div class="w">
+<div class="fg">
+<div><h3 style="color:#fff">Course Compass – La Bàn Học Phần</h3><p>Chọn đúng môn, đi đúng hướng. Đánh giá học phần thật từ sinh viên khoá trước.</p></div>
+<div><h3>Liên kết</h3><a href="#home">Trang chủ</a><a href="#search">Tìm học phần</a><a href="#review">Viết đánh giá</a></div>
+<div><h3>Liên hệ nhóm 9</h3><a href="mailto:nhom9.coursecompass@example.com">✉ nhom9.coursecompass@example.com</a><a href="tel:0900000000">☎ 0900 000 000</a><a href="#">Facebook: Course Compass ULIS</a><a href="#">Zalo: Nhóm 9 – Course Compass</a></div>
+</div>
+<div class="sm">© 2026 Nhóm 9 – Trường Đại học Ngoại ngữ, Đại học Quốc gia Hà Nội. Dữ liệu, thông tin liên hệ và nội dung trên bản xem thử này là dữ liệu mẫu.</div>
+</div></footer>
+<script>
+const K=["Tất cả","Khoa Tiếng Anh","Khoa Tiếng Nhật","Khoa Tiếng Trung","Khoa Tiếng Hàn","Bộ môn Chung"];
+const EX=["Tự luận","Trắc nghiệm","Vấn đáp","Tiểu luận / bài tập lớn","Kết hợp nhiều hình thức"];
+const C=[
+{id:1,c:"LIN1001",n:"Ngôn ngữ học đại cương",k:K[1],tc:3,gv:"TS. Nguyễn Văn A",s:"07/09/2026",e:"18/12/2026",r:[[4,"Tự luận","Chuyên cần 10%, giữa kỳ 30%, cuối kỳ 60%","Giảng kỹ, nhiều ví dụ","Học khái niệm bằng sơ đồ, đừng học thuộc lòng."],[3,"Tự luận","Giữa kỳ 40%, cuối kỳ 60%","Nói nhanh, cần đọc trước","Đọc giáo trình trước mỗi buổi."]]},
+{id:2,c:"PHI1001",n:"Triết học Mác – Lênin",k:K[5],tc:3,gv:"ThS. Trần Thị B",s:"07/09/2026",e:"11/12/2026",r:[[4,"Tự luận","Chuyên cần 20%, cuối kỳ 80%","Nghiêm túc, hay điểm danh","Ôn theo đề cương, viết ví dụ thực tế."],[5,"Tự luận","Cuối kỳ 70%, thuyết trình 30%","Lý thuyết nhiều, khô","Lập nhóm ôn và học đề các năm trước."]]},
+{id:3,c:"ENG2102",n:"Ngữ âm – Âm vị học",k:K[1],tc:2,gv:"TS. Lê Minh C",s:"14/09/2026",e:"04/12/2026",r:[[3,"Vấn đáp","Chuyên cần 20%, thi nói 80%","Thân thiện, sửa phát âm tận tình","Luyện phiên âm IPA mỗi ngày 15 phút."],[4,"Kết hợp nhiều hình thức","Giữa kỳ 30%, vấn đáp 70%","Yêu cầu cao về phát âm","Ghi âm giọng mình và so với mẫu."]]},
+{id:4,c:"TRA3101",n:"Dịch thuật cơ bản",k:K[1],tc:3,gv:"ThS. Phạm Thu D",s:"07/09/2026",e:"18/12/2026",r:[[4,"Tiểu luận / bài tập lớn","Bài tập tuần 30%, dự án dịch 70%","Chấm kỹ, nhiều bài thực hành","Đừng để dồn bài, nộp đúng hạn."],[5,"Tự luận","Giữa kỳ 40%, cuối kỳ 60%","Đề dịch dài","Luyện từ vựng chuyên ngành trước kỳ thi."]]},
+{id:5,c:"CUL2001",n:"Văn hóa Anh – Mỹ",k:K[1],tc:2,gv:"TS. Hoàng Văn E",s:"14/09/2026",e:"04/12/2026",r:[[2,"Trắc nghiệm","Chuyên cần 10%, thuyết trình 30%, thi 60%","Vui, nhiều video","Chọn chủ đề thuyết trình sớm."],[2,"Trắc nghiệm","Giữa kỳ 30%, cuối kỳ 70%","Dễ theo dõi","Đọc slide là đủ qua môn."]]},
+{id:6,c:"INT1001",n:"Tin học cơ sở",k:K[5],tc:2,gv:"ThS. Vũ Quang F",s:"07/09/2026",e:"27/11/2026",r:[[2,"Trắc nghiệm","Thực hành 40%, thi trên máy 60%","Hướng dẫn từng bước","Làm đủ bài thực hành là qua."],[1,"Trắc nghiệm","Thực hành 50%, thi 50%","Nhẹ nhàng","Ôn Excel cơ bản trước kỳ thi."]]},
+{id:7,c:"JAP1101",n:"Tiếng Nhật sơ cấp 1",k:K[2],tc:4,gv:"ThS. Đỗ Mai G",s:"07/09/2026",e:"18/12/2026",r:[[3,"Kết hợp nhiều hình thức","Kiểm tra nhỏ 30%, giữa kỳ 20%, cuối kỳ 50%","Nhiều bài tập, lớp vui","Học chữ Hiragana và Katakana thật chắc."],[4,"Kết hợp nhiều hình thức","Bài nhỏ 40%, cuối kỳ 60%","Tiến độ nhanh","Ôn từ vựng mỗi ngày bằng flashcard."]]},
+{id:8,c:"CHI1101",n:"Hán ngữ cơ sở 1",k:K[3],tc:4,gv:"ThS. Bùi Lan H",s:"07/09/2026",e:"18/12/2026",r:[[4,"Kết hợp nhiều hình thức","Chuyên cần 10%, kiểm tra 30%, cuối kỳ 60%","Chú trọng viết chữ Hán","Tập viết chữ mỗi ngày, đừng chỉ nhìn mặt chữ."],[5,"Tự luận","Giữa kỳ 40%, cuối kỳ 60%","Kiểm tra từ vựng liên tục","Học thanh điệu ngay từ tuần đầu."]]},
+{id:9,c:"KOR1101",n:"Tiếng Hàn sơ cấp 1",k:K[4],tc:4,gv:"ThS. Ngô Hà I",s:"07/09/2026",e:"18/12/2026",r:[[3,"Kết hợp nhiều hình thức","Chuyên cần 10%, nghe nói 30%, cuối kỳ 60%","Cô nói chậm, dễ hiểu","Thuộc bảng chữ Hangeul trước khi vào học."],[3,"Vấn đáp","Bài tập 30%, vấn đáp 70%","Khuyến khích nói nhiều","Chủ động phát biểu để lấy điểm nói."]]},
+{id:10,c:"RES2001",n:"Phương pháp nghiên cứu khoa học",k:K[5],tc:2,gv:"TS. Đặng Văn K",s:"14/09/2026",e:"04/12/2026",r:[[3,"Tiểu luận / bài tập lớn","Bài tập nhóm 40%, tiểu luận 60%","Hướng dẫn kỹ, hay góp ý","Chốt đề tài và nhóm từ tuần 2."],[4,"Tiểu luận / bài tập lớn","Đề cương 30%, bài hoàn chỉnh 70%","Yêu cầu trích dẫn chuẩn","Học cách trích dẫn APA ngay từ đầu."]]},
+{id:11,c:"ENG3105",n:"Giao tiếp liên văn hóa",k:K[1],tc:3,gv:"TS. Lý Thanh L",s:"07/09/2026",e:"18/12/2026",r:[[3,"Tiểu luận / bài tập lớn","Thảo luận 30%, tiểu luận 70%","Thảo luận sôi nổi","Lấy ví dụ thực tế từ trải nghiệm của bạn."],[2,"Tiểu luận / bài tập lớn","Chuyên cần 20%, bài cuối kỳ 80%","Cởi mở, dễ chịu","Đi học đều là lợi thế lớn."]]},
+{id:12,c:"POL1001",n:"Kinh tế chính trị Mác – Lênin",k:K[5],tc:2,gv:"ThS. Trịnh Hải M",s:"14/09/2026",e:"04/12/2026",r:[[4,"Tự luận","Chuyên cần 20%, cuối kỳ 80%","Nhiều khái niệm trừu tượng","Học theo sơ đồ tư duy cho từng chương."],[3,"Trắc nghiệm","Giữa kỳ 30%, cuối kỳ 70%","Rõ ràng, bám giáo trình","Làm trước đề trắc nghiệm của khoá trước."]]}
+];
+const avg=c=>c.r.reduce((a,x)=>a+x[0],0)/c.r.length;
+const lv=a=>a<2.5?["Dễ","d"]:a<3.5?["Trung bình","t"]:["Khó","k"];
+const st=n=>"★".repeat(Math.round(n))+"☆".repeat(5-Math.round(n));
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const $=s=>document.querySelector(s);
+let sel=0,f={q:"",k:"Tất cả",tc:"",d:""};
+const card=c=>{const a=avg(c),l=lv(a);return `<a class="card" href="#" onclick="openM(${c.id});return false" style="text-decoration:none;display:block"><span class="bd ${l[1]}">${l[0]}</span><h3 style="margin-top:10px">${esc(c.n)}</h3><div class="meta">${c.c} · ${c.tc} tín chỉ</div><div class="meta">${c.k}</div><div style="margin-top:8px"><span class="star">${st(a)}</span> <span class="meta">${a.toFixed(1)} (${c.r.length} đánh giá)</span></div></a>`};
+const rvh=r=>`<div class="rv"><span class="star">${st(r[0])}</span> <span class="meta">${esc(r[5]||"Học kỳ 1, 2025–2026")}</span><dl>${r[1]?`<dt>Hình thức thi</dt><dd>${esc(r[1])}</dd>`:""}${r[2]?`<dt>Cách tính điểm</dt><dd>${esc(r[2])}</dd>`:""}<dt>Phong cách dạy</dt><dd>${esc(r[3])}</dd><dt>Lời khuyên</dt><dd>${esc(r[4])}</dd></dl></div>`;
+function home(){const n=C.reduce((a,c)=>a+c.r.length,0),top=[...C].sort((a,b)=>b.r.length-a.r.length||avg(b)-avg(a)).slice(0,3);
+return `<div class="hero"><div class="w hg"><div><h1>Chọn đúng môn, đi đúng hướng</h1><p>Biết trước môn nặng hay nhẹ, thi thế nào, tính điểm ra sao từ đánh giá thật của sinh viên khoá trước, thay vì tin lời đồn.</p><div class="row"><a class="btn" href="#search">Tìm học phần</a><a class="btn o" href="#review">Viết đánh giá</a></div></div>
+<div class="dial"><svg viewBox="0 0 200 200" role="img" aria-label="La bàn chỉ mức độ khó"><circle cx="100" cy="100" r="92" fill="none" stroke="#f2a900" stroke-width="4"/><circle cx="100" cy="100" r="76" fill="#1b3768"/><text x="100" y="34" text-anchor="middle" fill="#fff" font-size="12" font-family="Lexend">KHÓ</text><text x="24" y="104" text-anchor="middle" fill="#fff" font-size="11" font-family="Lexend">DỄ</text><text x="176" y="104" text-anchor="middle" fill="#fff" font-size="11" font-family="Lexend">VỪA</text><g id="nd"><path d="M100 42l9 58h-18z" fill="#f2a900"/><path d="M100 158l9-58h-18z" fill="#fff"/></g><circle cx="100" cy="100" r="5" fill="#12284f"/></svg>
+<div class="chips"><button data-a="-90">Dễ</button><button data-a="90" class="on">Vừa</button><button data-a="0">Khó</button></div><small>Bấm để xem kim la bàn chỉ mức độ khó</small></div></div></div>
+<section><div class="w"><h2>Vì sao dùng La Bàn Học Phần</h2><div class="grid g2">
+<div class="card"><div class="ic">⚖</div><h3>Biết trước độ khó</h3><p class="meta">Mức độ khó là điểm trung bình từ đánh giá thật.</p></div>
+<div class="card"><div class="ic">✎</div><h3>Hiểu cách thi và tính điểm</h3><p class="meta">Hình thức thi và tỷ lệ điểm được ghi rõ từng học phần.</p></div>
+<div class="card"><div class="ic">★</div><h3>Học từ người đi trước</h3><p class="meta">Lời khuyên học tập từ sinh viên đã học xong.</p></div>
+<div class="card"><div class="ic">➤</div><h3>Tối ưu lộ trình</h3><p class="meta">Cân bằng môn nặng và nhẹ giữa các kỳ.</p></div></div></div></section>
+<section style="background:var(--sf)"><div class="w"><h2>Cách hoạt động</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center"><div>
+<p><b>Bước 1.</b> Tìm học phần theo khoa, số tín chỉ hoặc mức độ khó.</p><p><b>Bước 2.</b> Đọc đánh giá về thi cử, cách tính điểm, phong cách giảng dạy.</p><p><b>Bước 3.</b> Chọn môn phù hợp, rồi quay lại chia sẻ đánh giá của bạn.</p></div>
+<div class="vid"><div><b>▶</b><br>Video demo 45 giây<br><span class="meta" style="color:#9fb2d8">Chỗ đặt video hướng dẫn sử dụng</span></div></div></div></div></section>
+<section><div class="w"><h2>Học phần được quan tâm</h2><div class="grid">${top.map(card).join("")}</div><div class="row"><a class="btn o" style="color:var(--br)" href="#search">Xem tất cả học phần</a></div></div></section>
+<section><div class="w"><h2>Sinh viên nói gì</h2><div class="grid">
+<div class="card q"><p>“Mình xem đánh giá trước nên tránh được việc đăng ký hai môn nặng cùng kỳ.”</p><span class="meta">Sinh viên năm 2, Khoa Tiếng Anh</span></div>
+<div class="card q"><p>“Biết trước thi vấn đáp nên mình luyện nói từ đầu kỳ, điểm tốt hơn hẳn.”</p><span class="meta">Sinh viên năm 3, Khoa Tiếng Hàn</span></div>
+<div class="card q"><p>“Tìm môn rất nhanh, lọc theo tín chỉ giúp mình xếp lịch dễ hơn.”</p><span class="meta">Sinh viên năm 1, Khoa Tiếng Trung</span></div></div></div></section>
+<section><div class="w"><h2>Về dự án</h2><p class="sub">Mỗi kỳ đăng ký học phần, nhiều bạn chọn nhầm môn vì thông tin rời rạc và lời đồn trên mạng xã hội. La Bàn Học Phần giúp sinh viên Trường Đại học Ngoại ngữ, Đại học Quốc gia Hà Nội hiểu nội dung, độ khó, hình thức thi của học phần trước khi đăng ký, và học hỏi kinh nghiệm từ người học trước. Dự án do <b>Nhóm 9</b> thực hiện; mục tiêu là khoảng 30 học phần và 200 lượt đánh giá.</p></div></section>
+<section style="padding-top:0"><div class="w"><div class="cta"><h2>Bạn đã học xong một học phần?</h2><p style="color:#c9d5ee">Chia sẻ đánh giá của bạn để các khoá sau chọn môn đúng hơn.</p><a class="btn" href="#review">Viết đánh giá</a></div></div></section>`}
+function search(){const o=(a,v)=>a.map(x=>`<option${x==v?" selected":""}>${x}</option>`).join("");
+return `<section><div class="w"><h1 style="font-size:2rem">Tìm học phần</h1><div class="fl"><div style="grid-column:1/-1"><label>Tìm kiếm</label><input id="fq" value="${esc(f.q)}" placeholder="Nhập tên hoặc mã học phần, ví dụ: Dịch thuật"></div><div><label>Khoa</label><select id="fk">${o(K,f.k)}</select></div><div><label>Mức độ khó</label><select id="fd"><option value="">Tất cả</option>${["Dễ","Trung bình","Khó"].map(x=>`<option${f.d==x?" selected":""}>${x}</option>`).join("")}</select></div></div><div id="res"></div></div></section>`}
+function list(){const q=f.q.toLowerCase(),r=C.filter(c=>(!q||(c.n+c.c).toLowerCase().includes(q))&&(f.k=="Tất cả"||c.k==f.k)&&(!f.d||lv(avg(c))[0]==f.d));
+$("#res").innerHTML=r.length?`<p class="meta">${r.length} học phần</p><div class="grid">${r.map(card).join("")}</div>`:`<div class="card">Không có học phần phù hợp. Hãy bỏ bớt bộ lọc hoặc đổi từ khoá.</div>`}
+function detail(id){const c=C.find(x=>x.id==id);if(!c)return search();const a=avg(c),l=lv(a);
+return `<button class="back" onclick="closeM()">✕ Đóng</button><span class="bd ${l[1]}">${l[0]}</span><h1 style="font-size:2rem;margin-top:10px">${esc(c.n)}</h1>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><div class="card"><div class="meta">Mã học phần</div><b>${c.c}</b></div><div class="card"><div class="meta">Khoa</div><b>${c.k}</b></div><div class="card"><div class="meta">Số tín chỉ</div><b>${c.tc}</b></div><div class="card"><div class="meta">Giảng viên</div><b>${esc(c.gv)}</b></div><div class="card"><div class="meta">Thời gian học</div><b>${c.s} – ${c.e}</b></div><div class="card"><div class="meta">Độ khó trung bình</div><b>${a.toFixed(1)}/5</b> <span class="star">${st(a)}</span><div class="meta">${c.r.length} lượt đánh giá</div></div></div>
+<h2 style="margin-top:34px">Đánh giá của sinh viên</h2>${c.r.map(rvh).join("")}<div class="row"><button class="btn" onclick="sel=${c.id};closeM();location.hash='review'">Viết đánh giá cho học phần này</button></div>`}
+function review(){return `<section><div class="w" style="max-width:680px"><h1 style="font-size:2rem">Viết đánh giá</h1><p class="sub">Đánh giá khách quan, không công kích cá nhân. Thông tin của bạn giúp sinh viên khoá sau chọn môn đúng hơn.</p><div id="fm">
+<label>Học phần</label><select id="rc">${C.map(c=>`<option value="${c.id}"${c.id==sel?" selected":""}>${c.c} – ${esc(c.n)}</option>`).join("")}</select>
+<label>Giảng viên đã dạy</label><select id="rg"></select>
+<label>Mức độ khó</label><select id="rd"><option value="1">1 – Rất dễ</option><option value="2">2 – Dễ</option><option value="3" selected>3 – Trung bình</option><option value="4">4 – Khó</option><option value="5">5 – Rất khó</option></select>
+<label>Phong cách dạy của giảng viên</label><input id="rs" placeholder="Ví dụ: giảng kỹ, nhiều ví dụ">
+<label>Lời khuyên cho sinh viên khoá sau</label><textarea id="ra"></textarea>
+<label>Học kỳ đã học</label><select id="rh"><option>Học kỳ 1, 2025–2026</option><option>Học kỳ 2, 2024–2025</option><option>Học kỳ 1, 2024–2025</option></select>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="rn" checked style="width:auto"> Gửi ẩn danh</label>
+<p id="er" style="color:var(--hard);margin:10px 0 0"></p><div class="row"><button class="btn" id="sb">Gửi đánh giá</button></div></div></div></section>`}
+function bindReview(){const g=()=>{const c=C.find(x=>x.id==$("#rc").value);$("#rg").innerHTML=`<option>${esc(c.gv)}</option><option>Giảng viên khác</option>`};g();$("#rc").onchange=g;
+$("#sb").onclick=()=>{const a=$("#ra").value.trim(),s=$("#rs").value.trim();if(!a){$("#er").textContent="Vui lòng nhập lời khuyên cho sinh viên khoá sau.";return}
+const c=C.find(x=>x.id==$("#rc").value);c.r.push([+$("#rd").value,"","",s||"Chưa nhận xét",a,$("#rh").value]);sel=0;
+$("#fm").innerHTML=`<div class="ok"><h2>Cảm ơn bạn đã chia sẻ</h2><p>Đánh giá cho <b>${esc(c.n)}</b> đã được ghi nhận (bản xem thử lưu tạm trong trang này).</p><div class="row"><button class="btn" onclick="openM(${c.id})">Xem học phần</button><a class="btn o" style="color:var(--br)" href="#review" onclick="route()">Viết thêm</a></div></div>`}}
+function route(){const h=location.hash.slice(1)||"home",v=h,app=$("#app");
+app.innerHTML=h=="search"?search():h=="review"?review():home();
+document.querySelectorAll("#nav a[data-v]").forEach(a=>a.classList.toggle("on",a.dataset.v==v));$("#nav").classList.remove("open");
+if(h=="search"){list();[["fq","q"],["fk","k"],["fd","d"]].forEach(([i,k])=>$("#"+i).oninput=e=>{f[k]=e.target.value;list()})}
+if(h=="review")bindReview();
+if(h!="search"&&h!="review"){
+document.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{$("#nd").style.transform=`rotate(${b.dataset.a}deg)`;document.querySelectorAll(".chips button").forEach(x=>x.classList.toggle("on",x==b))});$("#nd").style.transform="rotate(90deg)"}
+closeM();window.scrollTo(0,0)}
+function openM(id){$("#md").innerHTML=detail(id);$("#ov").hidden=false;document.body.style.overflow="hidden";$("#md").scrollTop=0;$("#md .back").focus()}
+function closeM(){$("#ov").hidden=true;document.body.style.overflow=""}
+$("#ov").onclick=e=>{if(e.target.id=="ov")closeM()};addEventListener("keydown",e=>e.key=="Escape"&&closeM());
+$("#mb").onclick=()=>$("#nav").classList.toggle("open");
+$("#lh").onclick=e=>{e.preventDefault();$("#nav").classList.remove("open");$("#ft").scrollIntoView({behavior:"smooth"})};
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
